@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Designer’s Choice</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="designer-hero text-center">
+  <h2 class="text-pink">Exclusive Collection</h2>
+  <h1>Designer’s Choice 🌸</h1>
+  <p>Handcrafted floral designs by expert florists</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="container py-5">
+  <div class="row g-4">
+
+    <!-- CARD -->
+    <div class="col-md-4">
+      <div class="designer-card">
+        <img src="royal.jpg">
+        <div class="designer-overlay">
+          <h5>Royal Bouquet</h5>
+          <p>₹1499</p>
+          <button onclick="addToCart('Royal Bouquet',1499)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="designer-card">
+        <img src="luxuryroses.jpg">
+        <div class="designer-overlay">
+          <h5>Luxury Roses</h5>
+          <p>₹1299</p>
+          <button onclick="addToCart('Luxury Roses',1299)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="designer-card">
+        <img src="weddingspecial.jpg">
+        <div class="designer-overlay">
+          <h5>Wedding Special</h5>
+          <p>₹1999</p>
+          <button onclick="addToCart('Wedding Special',1999)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="designer-card">
+        <img src="elegant.jpg">
+        <div class="designer-overlay">
+          <h5>Elegant Basket</h5>
+          <p>₹999</p>
+          <button onclick="addToCart('Elegant Basket',999)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="designer-card">
+        <img src="romanticmix.jpg">
+        <div class="designer-overlay">
+          <h5>Romantic Mix</h5>
+          <p>₹1199</p>
+          <button onclick="addToCart('Romantic Mix',1199)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="designer-card">
+        <img src="giftdeluxe.jpg">
+        <div class="designer-overlay">
+          <h5>Gift Deluxe</h5>
+          <p>₹1599</p>
+          <button onclick="addToCart('Gift Deluxe',1599)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

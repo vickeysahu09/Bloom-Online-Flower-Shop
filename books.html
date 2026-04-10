@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flower Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar text-center py-1">
+  <small>Assam Flowers | Phone: 123456789 | Email: support@gmail.com</small>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold brand-logo">🌸 Bloom & Bliss</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item"><a class="nav-link" href="books.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="designer.html">Designer’s Choice</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">🛒 Cart</a></li>
+
+        <!-- Login / Logout Button -->
+        <li class="nav-item" id="auth-btn"></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero d-flex align-items-center">
+  <div class="container-fluid px-4">
+    <div class="row align-items-center">
+
+      <div class="col-md-6">
+        <h2 class="text-pink">A Unique Collection</h2>
+        <h1 class="display-5 fw-bold">Time to Blossom 🌸</h1>
+        <p>Fresh flowers crafted with love to celebrate every special moment of your life.</p>
+
+        <button class="btn btn-pink mt-2" onclick="window.location.href='shop.html'">
+          Shop Now
+        </button>
+      </div>
+
+      <div class="col-md-6">
+        <div class="hero-images">
+          <img src="download.jpg" class="img-main">
+          <div class="img-row">
+            <img src="bouget.jpg">
+            <img src="flower.jpg">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="features text-center py-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h5>🌷 Unique Collection</h5>
+        <p>Handpicked flowers</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>🚚 Quick Delivery</h5>
+        <p>Same day delivery</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>🎁 Exclusive Designs</h5>
+        <p>Best floral designers</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="products py-5">
+  <div class="container-fluid px-4">
+    <h2>Wonderful Gift</h2>
+    <p>Our Wonderful Arrangements</p>
+
+    <div class="row mt-4 g-4">
+
+      <div class="col-md-3">
+        <div class="card product-card h-100">
+          <img src="redroses.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Red Roses</h6>
+            <p>₹499</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card h-100">
+          <img src="mixflower.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Designer Mix</h6>
+            <p>₹699</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card h-100">
+          <img src="flower.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Flower Basket</h6>
+            <p>₹849</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card h-100">
+          <img src="premiumrose.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Premium Roses</h6>
+            <p>₹999</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script>
+
+  // 🔐 PROTECT PAGE
+  if (!localStorage.getItem("loggedIn")) {
+    window.location.href = "login.html";
+  }
+
+  let authBtn = document.getElementById("auth-btn");
+
+  // 🔄 LOGIN / LOGOUT SWITCH
+  if (localStorage.getItem("loggedIn")) {
+    authBtn.innerHTML = `
+      <span class="nav-link">👤 ${localStorage.getItem("username") || "User"}</span>
+      <a class="nav-link btn btn-outline-danger px-3 ms-2" href="#" onclick="logout()">Logout</a>
+    `;
+  } else {
+    authBtn.innerHTML = `
+      <a class="nav-link btn btn-outline-success px-3 ms-2" href="login.html">Login</a>
+    `;
+  }
+
+  // 🚪 LOGOUT
+  function logout() {
+    localStorage.clear();
+    window.location.href = "login.html";
+  }
+
+</script>
+</body>
+</html>

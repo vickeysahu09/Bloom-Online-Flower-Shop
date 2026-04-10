@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Books</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+<div class="container-fluid">
+<span class="navbar-brand">Library Management</span>
+</div>
+</nav>
+
+<div class="container mt-4">
+
+<div class="card p-4 shadow">
+
+<h4>Add Book</h4>
+
+<div class="row">
+
+<div class="col-md-3">
+<input id="title" class="form-control" placeholder="Title">
+</div>
+
+<div class="col-md-3">
+<input id="author" class="form-control" placeholder="Author">
+</div>
+
+<div class="col-md-3">
+<input id="category" class="form-control" placeholder="Category">
+</div>
+
+<div class="col-md-2">
+<input id="quantity" class="form-control" placeholder="Qty">
+</div>
+
+<div class="col-md-1">
+<button class="btn btn-primary" onclick="addBook()">Add</button>
+</div>
+
+</div>
+
+</div>
+
+<div class="card mt-4 shadow">
+
+<div class="card-body">
+
+<h4>Book List</h4>
+
+<table class="table table-striped table-hover">
+
+<thead class="table-dark">
+
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>Quantity</th>
+</tr>
+
+</thead>
+
+<tbody id="table"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
